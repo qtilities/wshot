@@ -1,8 +1,25 @@
 #!/bin/bash
+
+if command -v qarma &>/dev/null
+then
+	ZENITY="qarma"
+elif command -v zenity &>/dev/null
+then
+	ZENITY="zenity"
+elif command -v notify-send &>/dev/null
+then
+	notify-send -t 3000 -a Wshot -i /usr/share/pixmaps/wshot.png \
+		"Install qarma or zenity to use this program"
+	exit 1
+else
+	echo "Install qarma or zenity to use this program"
+	exit 1
+fi
+
 if
 	[ ! "$XDG_SESSION_TYPE" = "wayland" ];
 then
-	zenity \
+	"${ZENITY}" \
 			--title=Wshot \
 			--width=150 \
 			--warning \
@@ -13,7 +30,7 @@ fi
 
 if pgrep -x -u $USER "kwin_wayland" > /dev/null
 then
-	zenity \
+	"${ZENITY}" \
 	--title=Wshot \
 	--width=150 \
 	--warning \
@@ -53,7 +70,7 @@ WshotApp() {
 
 if command -v qarma &>/dev/null; then
 		# using qarma
-	local values=$(zenity \
+	local values=$("${ZENITY}" \
 		--window-icon=/usr/share/pixmaps/wshot.png \
 		--title=Wshot \
 		--text="$_textOptions" \
@@ -73,7 +90,7 @@ if command -v qarma &>/dev/null; then
 	OK="true"
 else
 	# using zenity
-	local values=$(zenity \
+	local values=$("${ZENITY}" \
 		--icon=/usr/share/pixmaps/wshot.png \
 		--title=Wshot \
 		--text="$_textOptions" \
@@ -146,7 +163,7 @@ fi
 		elif pgrep -x Hyprland > /dev/null; then
 		GEO="$(hyprctl -j activewindow | jq -r '"\(.at[0]),\(.at[1]) \(.size[0])x\(.size[1])"' | slurp)"
 		else
-		zenity \
+		"${ZENITY}" \
 			--title=Wshot \
 			--width=150 \
 			--warning \
