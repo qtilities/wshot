@@ -1,0 +1,92 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-02-03 15:12+0100\n"
+"PO-Revision-Date: 2026-12-07 16:58+0000\n"
+"Last-Translator: Kamal Kazımlı <kamal370@proton.me>\n"
+"Language-Team: Azerbaijani <https://translate.lxqt-project.org/projects/"
+"qtilities/wshot/az/>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.2.1\n"
+
+#: wshot.sh:8
+msgid "Options"
+msgstr "Seçimlər"
+
+#: wshot.sh:9
+msgid "Mode"
+msgstr "Rejim"
+
+#: wshot.sh:10
+msgid "Full screen"
+msgstr "Tam ekran"
+
+#: wshot.sh:11
+msgid "Selected area"
+msgstr "Seçilmiş sahə"
+
+#: wshot.sh:12
+msgid "Selected window"
+msgstr "Seçilmiş pəncərə"
+
+#: wshot.sh:13
+msgid "Include cursor"
+msgstr "Kursoru daxil et"
+
+#: wshot.sh:14
+msgid "no"
+msgstr "xeyr"
+
+#: wshot.sh:15
+msgid "yes"
+msgstr "bəli"
+
+#: wshot.sh:16
+msgid "Delay"
+msgstr "Gecikmə"
+
+#: wshot.sh:17
+msgid "Destination"
+msgstr "Hədəf"
+
+#: wshot.sh:18
+msgid "Save file"
+msgstr "Faylı yadda saxla"
+
+#: wshot.sh:19
+msgid "Clipboard"
+msgstr "Mübadilə buferi"
+
+#: wshot.sh:20
+msgid "Custom filename:"
+msgstr "Xüsusi fayl adı:"
+
+#: wshot.sh:21
+msgid "File type"
+msgstr "Fayl tipi"
+
+#: wshot.sh:22
+msgid "Open saved result"
+msgstr "Yadda saxlanılmış nəticəni aç"
+
+#: wshot.sh:23
+msgid "Screenshot copied to clipboard"
+msgstr "Ekran görüntüsü mübadilə buferinə kopyalandı"
+
+#: wshot.sh:24
+msgid "Screenshot saved as"
+msgstr "Ekran görüntüsü bu adla yadda saxlanıldı"
+
+#: wshot.sh:25
+msgid "Compositor does not support automatic window detection."
+msgstr "Kompozitor avtomatik pəncərə aşkarlanmasını dəstəkləmir."
